@@ -1,19 +1,19 @@
 {
-  "version": "7.3.9",
+  "version": "7.4.0",
   "source": {
-    "tag": "cachyos-7.3.9-1",
-    "url": "https://github.com/CachyOS/linux/releases/download/cachyos-7.3.9-1/cachyos-7.3.9-1.tar.gz",
-    "hash": "sha256-81QtZ2kfCnE6tnetr67DOY3q/NLQ1sbF3lpYfhsKxMg="
+    "tag": "cachyos-7.4.0-2",
+    "url": "https://github.com/CachyOS/linux/releases/download/cachyos-7.4.0-2/cachyos-7.4.0-2.tar.gz",
+    "hash": "sha256-m5h/EVgfFs+RR2LalYxVQVBqAp9vEB3h+29SlbYs10A="
   },
   "bore": {
-    "commit": "8f8ba9553e088de0aafcaedc973f8921eda86cdb",
-    "url": "https://raw.githubusercontent.com/CachyOS/kernel-patches/8f8ba9553e088de0aafcaedc973f8921eda86cdb/7.3/sched/0001-bore-cachy.patch",
-    "hash": "sha256-MUZkFQcB10j53LvTK+3HPkehI85JKYTYy7WpVp3Gg2c="
+    "commit": "fa940361a8192a92a08a0b5199deb06b26955265",
+    "url": "https://raw.githubusercontent.com/CachyOS/kernel-patches/fa940361a8192a92a08a0b5199deb06b26955265/7.4/sched/0001-bore-cachy.patch",
+    "hash": "sha256-bJAC2h9yb0D05WviVl00PnKxXCC5nyou3FXQ5IgVzK8="
   },
   "config": {
-    "commit": "d16eb41f38a434414c4c8e9bfdc5a1c3d7c81ed5",
-    "url": "https://raw.githubusercontent.com/CachyOS/linux-cachyos/d16eb41f38a434414c4c8e9bfdc5a1c3d7c81ed5/linux-cachyos-bore/config",
-    "hash": "sha256-MrPCAEv4ZAoaKA8M7qt6Q0dl600kbLgZEez/ES3eb1A="
+    "commit": "838abbd427a0d31d5c3ee7da935800ea245e63db",
+    "url": "https://raw.githubusercontent.com/CachyOS/linux-cachyos/838abbd427a0d31d5c3ee7da935800ea245e63db/linux-cachyos-bore/config",
+    "hash": "sha256-SOtdApj77UgjvU1cN6gvaBwiDVM97k/MZx9RUh7lRk4="
   },
-  "kernelOrgLatestStable": "7.3.9"
+  "kernelOrgLatestStable": "7.4"
 }
