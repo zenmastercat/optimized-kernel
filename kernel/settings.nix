@@ -79,5 +79,10 @@ with lib.kernel;
     HID = yes;
     # BTF needs a newer pahole for Clang+LTO; it was also off in your old setup.
     DEBUG_INFO_BTF = no;
+    # No debug symbols: the toolchain default (DWARF) bloated the build tree
+    # past the disk (2026-12-24). Costs: no symbol-level crash debugging.
+    DEBUG_INFO = no;
+    DEBUG_INFO_NONE = yes;
+    DEBUG_INFO_DWARF_TOOLCHAIN_DEFAULT = no;
   };
 }
